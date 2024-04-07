@@ -2,10 +2,10 @@
 ## Requisitos de Usuário
 
 ### Must have
-UR-1 Como usuário, eu quero visualizar fazer upload automático das minhas fotos de viagem para que nenhum registro seja perdido
+> UR-1 Como usuário, eu quero visualizar fazer upload automático das minhas fotos de viagem para que nenhum registro seja perdido
 
 ### Should have
-UR-2 Como responsável pelo impressão de álbuns, eu quero listar todos os albuns a serem impressos para planejar a ocupação das máquinas
+> UR-2 Como responsável pelo impressão de álbuns, eu quero listar todos os albuns a serem impressos para planejar a ocupação das máquinas
 
 ### Could have
 ### Would have
@@ -14,7 +14,48 @@ UR-2 Como responsável pelo impressão de álbuns, eu quero listar todos os albu
 ## Requisitos de Sistema
 ### Requisitos Funcionais
 
-|Teste|ttw|
+|RQF-01|Sincronização|
 |-|-|
-|Função| Sincronizar fotos de dispositivo móvel|
-|||
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição| Durante uma viagem, todas as novas mídias geradas pelo usuário devem ser enviadas ao servidor para seleção e processamento |
+|Entradas| Fotos, Vídeos e Áudios|
+|Origem| Dispositivo móvel do usuário|
+|Saídas|Arquivos no servidor; Metadata padronizada (geolocalização, data, hora, pessoas na foto) |
+|Destino| Servidores da AI Solution|
+|Ação| A cada 15 minutos são listadas as mídias no aplicativo. Esta lista é comparada com uma lista de mídias sincronizadas com o servidor. Caso novos arquivos sejam detectados, estes são enviados para o servidor. |
+|Pré-condição| Aviso de viagem ativado; Novas mídias geradas|
+|Pós-condição| Aviso de `mídia sincronizada` é exibido na tela. |
+|Efeitos Colaterais| Maior consumo do pacote de dados; Maior consumo de Bateria |
+
+
+
+|RQF-XX|Template|
+|-|-|
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição||
+|Entradas||
+|Origem||
+|Saídas||
+|Destino||
+|Ação||
+|Pré-condição||
+|Pós-condição||
+|Efeitos Colaterais||
+
+
+## Requisitos Não-Funcionais
+> RQNF-01 O app deve funcionar em iOS e Android. [Portabilidade]
+
+> RQNF-02 O app deve autenticar o usuário por biometria [Segurança]
+
+> RQNF-03 O app não deve consumir mais do que 2GB mensais do pacote de dados [Desempenho]
+
+
+## Matriz de Rastreabilidade
+||UR-1|UR-2|
+|-|-|-|
+|RQF-01|X||
+|RQF-01||X|
+|RQNF-01|||
+|RQNF-02|||
+|RQNF-02|||
