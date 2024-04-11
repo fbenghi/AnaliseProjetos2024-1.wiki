@@ -2,12 +2,14 @@
 ## Requisitos de Usuário
 
 ### Must have
-> UR-1 Como usuário, eu quero visualizar fazer upload automático das minhas fotos de viagem para que nenhum registro seja perdido
+> UR-1 Como usuário, eu quero fazer upload automático das minhas fotos de viagem para que nenhum registro seja perdido
 
 ### Should have
-> UR-2 Como responsável pelo impressão de álbuns, eu quero listar todos os albuns a serem impressos para planejar a ocupação das máquinas
+> UR-2 Como responsável pelo impressão de álbuns, eu quero listar todos os albuns a serem impressos para planejar a ocupação das impressos
 
 ### Could have
+> UR-3 Como usuário, eu quero reconhecimento facial das pessoas nas minhas mídias para organizar as minhas fotos
+
 ### Would have
 
 
@@ -50,12 +52,15 @@
 
 > RQNF-03 O app não deve consumir mais do que 2GB mensais do pacote de dados [Desempenho]
 
+> RQNF-04 O app deve deve reconhecer as pessoas em fotos em até 10 segundos [Velocidade; Desempenho]
+
 
 ## Matriz de Rastreabilidade
-||UR-1|UR-2|
-|-|-|-|
-|RQF-01|X||
-|RQF-01||X|
-|RQNF-01|||
-|RQNF-02|||
-|RQNF-02|||
+||UR-1|UR-2|UR-3|
+|-|-|-|-|
+|RQF-01|X|||
+|RQF-01||X||
+|RQNF-01||||
+|RQNF-02||||
+|RQNF-03||||
+|RQNF-04|||x|
